@@ -44,7 +44,7 @@ jobs:
       - name: Downdload Artifact
         uses: actions/download-artifact@v4
         with:
-          name: uv-artifact
+          name: mlg-artifact
           path: artifacts/
 
       - name: Azure Login
